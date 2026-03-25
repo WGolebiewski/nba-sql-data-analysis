@@ -15,5 +15,5 @@ WHERE
 GROUP BY
   player.full_name
 ORDER BY
-  "Points scored" DESC
+  "Field Goals Made" DESC
 LIMIT 10
